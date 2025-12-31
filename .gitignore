@@ -1,0 +1,14 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Laravel
+backend/.env
+backend/vendor/
+backend/storage/*.key
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
